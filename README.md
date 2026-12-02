@@ -113,7 +113,7 @@ Relayo is a full-stack communication application designed to facilitate private,
 
 Relayo is my foundational full-stack engineering project, intended to establish reusable development patterns, architectural principles, and implementation practices for future applications.
 
-![Relayo landing page](assets/projects/relayo-landing.png)
+<img src="assets/projects/relayo-landing.png" width="600" alt="Relayo landing page">
 
 ### 02. PATUMAS — Pamoja Tuinuane Management System
 
@@ -145,11 +145,11 @@ A full-stack group management and financial administration system designed to st
 - Financial transaction tracking and reconciliation.
 - Auditability and controlled financial corrections.
 
-[![PATUMAS landing page](assets/projects/PatumasLandingPage.png)](https://transaction-app-59k9.vercel.app/)
+<a href="https://transaction-app-59k9.vercel.app/"><img src="assets/projects/PatumasLandingPage.png" width="600" alt="PATUMAS landing page"></a>
 
-[![PATUMAS dashboard](assets/projects/Patumas-dashboard.png)](https://transaction-app-59k9.vercel.app/)
+<a href="https://transaction-app-59k9.vercel.app/"><img src="assets/projects/Patumas-dashboard.png" width="600" alt="PATUMAS dashboard"></a>
 
-[![PATUMAS finances](assets/projects/patumas-finances.png)](https://transaction-app-59k9.vercel.app/)
+<a href="https://transaction-app-59k9.vercel.app/"><img src="assets/projects/patumas-finances.png" width="600" alt="PATUMAS finances"></a>
 
 [Open PATUMAS](https://transaction-app-59k9.vercel.app/)
 
@@ -185,11 +185,11 @@ A full-stack productivity application designed to help users organize personal t
 - Input validation and security middleware.
 - Independently deployable frontend and backend.
 
-[![TaskManager landing page](assets/projects/taskManagerLandingPage.png)](https://task-manager-flax-tau-60.vercel.app/)
+<a href="https://task-manager-flax-tau-60.vercel.app/"><img src="assets/projects/taskManagerLandingPage.png" width="600" alt="TaskManager landing page"></a>
 
-[![TaskManager home page](assets/projects/TaskManagerHomePage.png)](https://task-manager-flax-tau-60.vercel.app/)
+<a href="https://task-manager-flax-tau-60.vercel.app/"><img src="assets/projects/TaskManagerHomePage.png" width="600" alt="TaskManager home page"></a>
 
-[![TaskManager dashboard](assets/projects/taskmanager-dashboard.png)](https://task-manager-flax-tau-60.vercel.app/)
+<a href="https://task-manager-flax-tau-60.vercel.app/"><img src="assets/projects/taskmanager-dashboard.png" width="600" alt="TaskManager dashboard"></a>
 
 [Open TaskManager](https://task-manager-flax-tau-60.vercel.app/)
 
@@ -222,7 +222,7 @@ A responsive personal portfolio website designed to showcase professional backgr
 - Persistent user theme preferences.
 - Semantic HTML and accessibility considerations.
 
-[![Silentmover homepage](assets/projects/silentMover-homepage.png)](https://silentmover.vercel.app/)
+<a href="https://silentmover.vercel.app/"><img src="assets/projects/silentMover-homepage.png" width="600" alt="Silentmover homepage"></a>
 
 [Open Silentmover](https://silentmover.vercel.app/)
 
