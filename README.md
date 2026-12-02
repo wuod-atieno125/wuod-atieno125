@@ -10,10 +10,10 @@
 
 ## 👨‍💻 About Me
 
-<table>
+<table border="0" cellpadding="0" cellspacing="0">
   <tr>
-    <td align="center" valign="top" width="350">
-      <img src="assets/profile/profile.jpeg" width="320" style="border-radius:50%" alt="Profile photo of Haningtone Omondi">
+    <td align="center" valign="top" width="350" style="border:0">
+      <img src="assets/profile/profile.jpeg" width="320" height="320" style="display:block;margin:0 auto;border:0;border-radius:50%" alt="Profile photo of Haningtone Omondi">
     </td>
     <td valign="top">
       <p>I am a Full-Stack Developer focused on designing, developing, and maintaining modern web applications. My interests span the entire software development lifecycle, from frontend engineering and backend architecture to database design, API development, and application integration.</p>
