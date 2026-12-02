@@ -145,11 +145,11 @@ A full-stack group management and financial administration system designed to st
 - Financial transaction tracking and reconciliation.
 - Auditability and controlled financial corrections.
 
-![PATUMAS landing page](assets/projects/PatumasLandingPage.png)
+[![PATUMAS landing page](assets/projects/PatumasLandingPage.png)](https://transaction-app-59k9.vercel.app/)
 
-![PATUMAS dashboard](assets/projects/Patumas-dashboard.png)
+[![PATUMAS dashboard](assets/projects/Patumas-dashboard.png)](https://transaction-app-59k9.vercel.app/)
 
-![PATUMAS finances](assets/projects/patumas-finances.png)
+[![PATUMAS finances](assets/projects/patumas-finances.png)](https://transaction-app-59k9.vercel.app/)
 
 [Open PATUMAS](https://transaction-app-59k9.vercel.app/)
 
@@ -185,11 +185,11 @@ A full-stack productivity application designed to help users organize personal t
 - Input validation and security middleware.
 - Independently deployable frontend and backend.
 
-![TaskManager landing page](assets/projects/taskManagerLandingPage.png)
+[![TaskManager landing page](assets/projects/taskManagerLandingPage.png)](https://task-manager-flax-tau-60.vercel.app/)
 
-![TaskManager home page](assets/projects/TaskManagerHomePage.png)
+[![TaskManager home page](assets/projects/TaskManagerHomePage.png)](https://task-manager-flax-tau-60.vercel.app/)
 
-![TaskManager dashboard](assets/projects/taskmanager-dashboard.png)
+[![TaskManager dashboard](assets/projects/taskmanager-dashboard.png)](https://task-manager-flax-tau-60.vercel.app/)
 
 [Open TaskManager](https://task-manager-flax-tau-60.vercel.app/)
 
@@ -222,7 +222,7 @@ A responsive personal portfolio website designed to showcase professional backgr
 - Persistent user theme preferences.
 - Semantic HTML and accessibility considerations.
 
-![Silentmover homepage](assets/projects/silentMover-homepage.png)
+[![Silentmover homepage](assets/projects/silentMover-homepage.png)](https://silentmover.vercel.app/)
 
 [Open Silentmover](https://silentmover.vercel.app/)
 
