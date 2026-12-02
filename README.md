@@ -2,29 +2,28 @@
 
 ### Full-Stack Developer | Software Engineering | Web Technologies
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e40af&height=180&section=header&text=Building%20Ideas%20Into%20Software&fontSize=30&fontColor=ffffff&fontAlignY=50&desc=Full-Stack%20Development%20%7C%20Continuous%20Engineering%20Growth&descSize=13&descAlignY=72](https://capsule-render.vercel.app/api?type=rect\&color=0:0f172a,100:1e40af\&height=180\&section=header\&text=Building%20Ideas%20Into%20Software\&fontSize=30\&fontColor=ffffff\&fontAlignY=50\&desc=Full-Stack%20Development%20%7C%20Continuous%20Engineering%20Growth\&descSize=13\&descAlignY=72)" width="100%" alt="Developer profile banner"/>
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/wuod-atieno125](https://github.com/wuod-atieno125)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=wuod-atieno125&label=PROFILE%20VIEWS&color=1e40af&style=flat-square](https://komarev.com/ghpvc/?username=wuod-atieno125\&label=PROFILE%20VIEWS\&color=1e40af\&style=flat-square)" alt="Profile views"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <img src="assets/branding/profile-banner.jpg" width="100%" alt="Developer banner with profile portrait on the right">
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a Full-Stack Developer focused on designing, developing, and maintaining modern web applications. My interests span the entire software development lifecycle, from frontend engineering and backend architecture to database design, API development, and application integration.
-
-I approach software development as a continuous engineering discipline: understanding problems, designing structured solutions, implementing maintainable systems, and refining them through testing and iteration.
-
-My technical direction is centered on the JavaScript ecosystem, with React for frontend development and Node.js and Express.js for backend engineering. I work with PostgreSQL for relational data management and explore technologies such as Prisma ORM and Socket.IO for building structured and real-time applications.
-
-My practical experience includes developing productivity applications, management systems, financial administration solutions, and personal web projects. These projects have provided opportunities to apply software engineering principles across authentication, database management, API development, application security, and modular architecture.
-
-Beyond application development, I am interested in software architecture, engineering best practices, collaborative development, and emerging AI technologies.
+<table>
+  <tr>
+    <td align="center" valign="top" width="350">
+      <img src="assets/profile/profile.jpeg" width="320" style="border-radius:50%" alt="Profile photo of Haningtone Omondi">
+    </td>
+    <td valign="top">
+      <p>I am a Full-Stack Developer focused on designing, developing, and maintaining modern web applications. My interests span the entire software development lifecycle, from frontend engineering and backend architecture to database design, API development, and application integration.</p>
+      <p>I approach software development as a continuous engineering discipline: understanding problems, designing structured solutions, implementing maintainable systems, and refining them through testing and iteration.</p>
+      <p>My technical direction is centered on the JavaScript ecosystem, with React for frontend development and Node.js and Express.js for backend engineering. I work with PostgreSQL for relational data management and explore technologies such as Prisma ORM and Socket.IO for building structured and real-time applications.</p>
+      <p>My practical experience includes developing productivity applications, management systems, financial administration solutions, and personal web projects. These projects have provided opportunities to apply software engineering principles across authentication, database management, API development, application security, and modular architecture.</p>
+      <p>Beyond application development, I am interested in software architecture, engineering best practices, collaborative development, and emerging AI technologies.</p>
+    </td>
+  </tr>
+</table>
 
 **Areas of focus:**
 
@@ -43,68 +42,41 @@ Beyond application development, I am interested in software architecture, engine
 
 ### Frontend Engineering
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,vite&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,vite\&theme=dark)" alt="HTML, CSS, JavaScript, React and Vite"/>
-\</p>
-
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- React.js
-- React Router
-- Vite
+<p>HTML5 · CSS3</p>
+<p><img src="assets/techImages/js.jpeg" height="64" align="middle" alt="JavaScript"> JavaScript (ES6+)</p>
+<p><img src="assets/techImages/react.jpeg" height="64" align="middle" alt="React"> React.js · React Router</p>
+<p><img src="assets/techImages/vite.jpeg" height="64" align="middle" alt="Vite"> Vite</p>
 
 ### Backend Engineering
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express&theme=dark](https://skillicons.dev/icons?i=nodejs,express\&theme=dark)" alt="Node.js and Express.js"/> \</p>
-
-- Node.js
-- Express.js
-- RESTful API development
-- Middleware and server-side validation
-- Session-based authentication
-- Socket.IO
+<p><img src="assets/techImages/node.jpeg" height="64" align="middle" alt="Node.js"> Node.js · Express.js</p>
+<p>RESTful API development · Middleware and server-side validation</p>
+<p>Session-based authentication · Socket.IO</p>
 
 ### Database & Data Management
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,prisma&theme=dark](https://skillicons.dev/icons?i=postgres,prisma\&theme=dark)" alt="PostgreSQL and Prisma"/> \</p>
-
-- PostgreSQL
-- Prisma ORM
-- Relational database design
-- Database migrations and schema management
-- Data integrity and transaction management
+<p>PostgreSQL · Prisma ORM</p>
+<p>Relational database design · Database migrations and schema management</p>
+<p>Data integrity and transaction management</p>
 
 ### Development & Productivity Tools
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=vscode,postman,npm,linux&theme=dark](https://skillicons.dev/icons?i=vscode,postman,npm,linux\&theme=dark)" alt="VS Code, Postman, npm and Linux"/> \</p>
-
-- Visual Studio Code – Code editing and development.
-- Postman – API development and testing.
-- npm – Package and dependency management.
-- Vite – Frontend development and build tooling.
-- Linux – Development environment and command-line workflows.
+<p><img src="assets/techImages/VSCode.jpeg" height="64" align="middle" alt="Visual Studio Code"> Visual Studio Code – Code editing and development</p>
+<p><img src="assets/techImages/postman.jpeg" height="64" align="middle" alt="Postman"> Postman – API development and testing</p>
+<p>npm – Package and dependency management · Vite – Frontend development and build tooling</p>
+<p><img src="assets/techImages/linux.jpeg" height="64" align="middle" alt="Linux"> Linux – Development environment and command-line workflows</p>
 
 ### Version Control & Collaboration
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github&theme=dark](https://skillicons.dev/icons?i=git,github\&theme=dark)" alt="Git and GitHub"/>
-\</p>
-
-- Git – Distributed version control.
-- GitHub – Repository hosting and collaboration.
-- Branch-based development and feature management.
-- Pull requests and code review workflows.
-- Commit management and collaborative development.
+<p><img src="assets/techImages/git.jpeg" height="64" align="middle" alt="Git"> Git – Distributed version control</p>
+<p><img src="assets/techImages/github.jpeg" height="64" align="middle" alt="GitHub"> GitHub – Repository hosting and collaboration</p>
+<p>Branch-based development and feature management · Pull requests and code review workflows · Commit management and collaborative development</p>
 
 ### Additional Technologies & Integrations
 
-- Nodemailer and SMTP – Email delivery.
-- Safaricom Daraja API – M-Pesa payment integration.
-- bcrypt – Password hashing.
-- JWT and server-side sessions – Authentication infrastructure.
-- Helmet and CORS – Backend security and cross-origin configuration.
-- Lucide Icons and React Icons – Interface iconography.
+<p>Nodemailer and SMTP – Email delivery · Safaricom Daraja API – M-Pesa payment integration</p>
+<p>bcrypt – Password hashing · JWT and server-side sessions – Authentication infrastructure</p>
+<p>Helmet and CORS – Backend security and cross-origin configuration · Lucide Icons and React Icons – Interface iconography</p>
 
 ---
 
@@ -114,7 +86,7 @@ My development journey is driven by practical implementation. Each project provi
 
 ### 01. Relayo — Real-Time Messaging Application
 
-\<p>   \<img src="[https://img.shields.io/badge/Status-In%20Development-orange?style=flat-square](https://img.shields.io/badge/Status-In%20Development-orange?style=flat-square)" alt="In development"/>   \<img src="[https://img.shields.io/badge/Category-Full--Stack%20Development-blue?style=flat-square](https://img.shields.io/badge/Category-Full--Stack%20Development-blue?style=flat-square)" alt="Full-stack development"/> \</p>
+**Status:** In development · **Category:** Full-stack application
 
 Relayo is a full-stack communication application designed to facilitate private, real-time one-to-one messaging.
 
@@ -133,9 +105,11 @@ Relayo is a full-stack communication application designed to facilitate private,
 
 Relayo is my foundational full-stack engineering project, intended to establish reusable development patterns, architectural principles, and implementation practices for future applications.
 
+![Relayo landing page](assets/projects/relayo-landing.png)
+
 ### 02. PATUMAS — Pamoja Tuinuane Management System
 
-\<p>   \<img src="[https://img.shields.io/badge/Status-Completed-success?style=flat-square](https://img.shields.io/badge/Status-Completed-success?style=flat-square)" alt="Completed"/>   \<img src="[https://img.shields.io/badge/Category-Management%20System-blue?style=flat-square](https://img.shields.io/badge/Category-Management%20System-blue?style=flat-square)" alt="Management system"/> \</p>
+**Status:** Completed · **Category:** Management system
 
 A full-stack group management and financial administration system designed to streamline membership management, financial transactions, contributions, welfare support, and administrative operations.
 
@@ -163,11 +137,17 @@ A full-stack group management and financial administration system designed to st
 - Financial transaction tracking and reconciliation.
 - Auditability and controlled financial corrections.
 
-\<p>   \<a href="[https://transaction-app-59k9.vercel.app/](https://transaction-app-59k9.vercel.app/)">     \<img src="[https://img.shields.io/badge/Live%20Application-Visit%20PATUMAS-1e40af?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live%20Application-Visit%20PATUMAS-1e40af?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Visit PATUMAS"/>   \</a> \</p>
+![PATUMAS landing page](assets/projects/PatumasLandingPage.png)
+
+![PATUMAS dashboard](assets/projects/Patumas-dashboard.png)
+
+![PATUMAS finances](assets/projects/patumas-finances.png)
+
+[Open PATUMAS](https://transaction-app-59k9.vercel.app/)
 
 ### 03. TaskManager — Daily Task Management Application
 
-\<p>   \<img src="[https://img.shields.io/badge/Status-Completed-success?style=flat-square](https://img.shields.io/badge/Status-Completed-success?style=flat-square)" alt="Completed"/>   \<img src="[https://img.shields.io/badge/Category-Productivity%20Application-blue?style=flat-square](https://img.shields.io/badge/Category-Productivity%20Application-blue?style=flat-square)" alt="Productivity application"/> \</p>
+**Status:** Completed · **Category:** Productivity application
 
 A full-stack productivity application designed to help users organize personal tasks, manage deadlines, monitor progress, and improve productivity through structured task management.
 
@@ -197,15 +177,17 @@ A full-stack productivity application designed to help users organize personal t
 - Input validation and security middleware.
 - Independently deployable frontend and backend.
 
-\<p>
-&#x20; \<a href="[https://task-manager-flax-tau-60.vercel.app/](https://task-manager-flax-tau-60.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Live%20Application-Visit%20TaskManager-1e40af?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live%20Application-Visit%20TaskManager-1e40af?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Visit TaskManager"/>
-&#x20; \</a>
-\</p>
+![TaskManager landing page](assets/projects/taskManagerLandingPage.png)
+
+![TaskManager home page](assets/projects/TaskManagerHomePage.png)
+
+![TaskManager dashboard](assets/projects/taskmanager-dashboard.png)
+
+[Open TaskManager](https://task-manager-flax-tau-60.vercel.app/)
 
 ### 04. Silentmover — Personal Developer Portfolio
 
-\<p>   \<img src="[https://img.shields.io/badge/Status-Completed-success?style=flat-square](https://img.shields.io/badge/Status-Completed-success?style=flat-square)" alt="Completed"/>   \<img src="[https://img.shields.io/badge/Category-Personal%20Portfolio-blue?style=flat-square](https://img.shields.io/badge/Category-Personal%20Portfolio-blue?style=flat-square)" alt="Personal portfolio"/> \</p>
+**Status:** Completed · **Category:** Personal portfolio
 
 A responsive personal portfolio website designed to showcase professional background, technical skills, development projects, and contact information.
 
@@ -232,11 +214,9 @@ A responsive personal portfolio website designed to showcase professional backgr
 - Persistent user theme preferences.
 - Semantic HTML and accessibility considerations.
 
-\<p>
-&#x20; \<a href="[https://silentmover.vercel.app/](https://silentmover.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Live%20Portfolio-Visit%20Silentmover-1e40af?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live%20Portfolio-Visit%20Silentmover-1e40af?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Visit Silentmover"/>
-&#x20; \</a>
-\</p>
+![Silentmover homepage](assets/projects/silentMover-homepage.png)
+
+[Open Silentmover](https://silentmover.vercel.app/)
 
 ---
 
@@ -265,27 +245,16 @@ My approach to learning is centered on practical implementation, problem-solving
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=wuod-atieno125&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=wuod-atieno125\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" height="165" alt="GitHub statistics"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=wuod-atieno125&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=wuod-atieno125\&layout=compact\&theme=github_dark\&hide_border=true)" height="165" alt="Most used programming languages"/>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=wuod-atieno125&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=wuod-atieno125\&theme=github-dark-blue\&hide_border=true)" width="100%" alt="GitHub contribution streak"/>
-\</p>
+See my [GitHub profile](https://github.com/wuod-atieno125) for current repositories and contribution activity.
 
 ---
 
 ## 🌐 Connect & Explore
 
-\<p align="center">   \<a href="[https://github.com/wuod-atieno125](https://github.com/wuod-atieno125)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub profile"/>   \</a>   \<a href="[https://silentmover.vercel.app/](https://silentmover.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Silentmover-1e40af?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Silentmover-1e40af?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Personal portfolio"/>   \</a> \</p>
+[GitHub profile](https://github.com/wuod-atieno125) · [Silentmover portfolio](https://silentmover.vercel.app/)
 
 ---
 
-\<p align="center">
-&#x20; \<b>Engineering with purpose. Building with consistency. Growing through every line of code.\</b>
-\</p>
+**Engineering with purpose. Building with consistency. Growing through every line of code.**
 
-\<p align="center">
-&#x20; \<i>Always learning. Always building. Always improving.\</i>
-\</p>
+*Always learning. Always building. Always improving.*
