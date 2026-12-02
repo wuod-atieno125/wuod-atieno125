@@ -10,31 +10,39 @@
 
 ## 👨‍💻 About Me
 
-<table border="0" cellpadding="0" cellspacing="0">
+<table width="100%" border="0" cellpadding="16" cellspacing="0" bgcolor="#2B3038">
   <tr>
-    <td align="center" valign="top" width="350" style="border:0">
+    <td align="center" valign="top" width="350" style="border:0" bgcolor="#2B3038">
       <img src="assets/profile/profile.jpeg" width="320" height="320" style="display:block;margin:0 auto;border:0;border-radius:50%" alt="Profile photo of Haningtone Omondi">
     </td>
-    <td valign="top">
+    <td valign="top" bgcolor="#2B3038">
+      <font color="#F0F6FC">
       <p>I am a Full-Stack Developer focused on designing, developing, and maintaining modern web applications. My interests span the entire software development lifecycle, from frontend engineering and backend architecture to database design, API development, and application integration.</p>
       <p>I approach software development as a continuous engineering discipline: understanding problems, designing structured solutions, implementing maintainable systems, and refining them through testing and iteration.</p>
       <p>My technical direction is centered on the JavaScript ecosystem, with React for frontend development and Node.js and Express.js for backend engineering. I work with PostgreSQL for relational data management and explore technologies such as Prisma ORM and Socket.IO for building structured and real-time applications.</p>
       <p>My practical experience includes developing productivity applications, management systems, financial administration solutions, and personal web projects. These projects have provided opportunities to apply software engineering principles across authentication, database management, API development, application security, and modular architecture.</p>
       <p>Beyond application development, I am interested in software architecture, engineering best practices, collaborative development, and emerging AI technologies.</p>
+      </font>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" bgcolor="#2B3038">
+      <font color="#F0F6FC">
+      <p><strong>Areas of focus:</strong></p>
+      <ul>
+        <li>Full-stack web application development.</li>
+        <li>Frontend architecture and component-driven development.</li>
+        <li>RESTful API design and backend engineering.</li>
+        <li>Relational database design and data management.</li>
+        <li>Authentication, authorization, and application security.</li>
+        <li>Real-time communication systems.</li>
+        <li>Software architecture and collaborative engineering workflows.</li>
+        <li>AI technologies and prompt engineering.</li>
+      </ul>
+      </font>
     </td>
   </tr>
 </table>
-
-**Areas of focus:**
-
-- Full-stack web application development.
-- Frontend architecture and component-driven development.
-- RESTful API design and backend engineering.
-- Relational database design and data management.
-- Authentication, authorization, and application security.
-- Real-time communication systems.
-- Software architecture and collaborative engineering workflows.
-- AI technologies and prompt engineering.
 
 ---
 
